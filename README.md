@@ -18,7 +18,7 @@ React로 만든 스톱워치형 타이머 앱입니다.
 - CSS
 
 ## 🚀 실행 방법
-\```bash
+```bash
 npm install
 npm run dev
-\```
+```
